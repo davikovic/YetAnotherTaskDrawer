@@ -1,0 +1,23 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="SurfaceBgBrush" Color="#18181B"/>
+    <SolidColorBrush x:Key="SurfaceElevatedBrush" Color="#202024"/>
+    <SolidColorBrush x:Key="SidebarBgBrush" Color="#141417"/>
+    <SolidColorBrush x:Key="BorderBrushSubtle" Color="#2B2B31"/>
+    <SolidColorBrush x:Key="BorderBrushStrong" Color="#3E3E47"/>
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="#F4F4F5"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="#9A9AA3"/>
+    <SolidColorBrush x:Key="HoverBgBrush" Color="#27272D"/>
+    <SolidColorBrush x:Key="PressedBgBrush" Color="#32323A"/>
+    <SolidColorBrush x:Key="SelectedBgBrush" Color="#262A35"/>
+    <SolidColorBrush x:Key="AccentBrush" Color="#3B82F6"/>
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#2563EB"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="#EF4444"/>
+
+    <!-- Translucent Flyout brushes (paired with Windows 11 native Acrylic) -->
+    <SolidColorBrush x:Key="FlyoutBgBrush" Color="#9E141418"/>
+    <SolidColorBrush x:Key="FlyoutBorderBrush" Color="#22FFFFFF"/>
+    <SolidColorBrush x:Key="FlyoutHoverBrush" Color="#18FFFFFF"/>
+    <SolidColorBrush x:Key="FlyoutPressedBrush" Color="#24FFFFFF"/>
+    <SolidColorBrush x:Key="DropOverlayBgBrush" Color="#CC141418"/>
+</ResourceDictionary>

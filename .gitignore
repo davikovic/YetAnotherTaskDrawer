@@ -1,0 +1,29 @@
+# Build outputs
+bin/
+obj/
+dist/
+*.exe
+*.dll
+*.pdb
+*.cache
+
+# Visual Studio / Rider / VS Code
+.vs/
+*.user
+*.suo
+*.sln.docstates
+.idea/
+.vscode/
+
+# Environment & secrets
+.env
+.env.*
+*.pfx
+*.snk
+*.key
+
+# OS & temporary files
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
